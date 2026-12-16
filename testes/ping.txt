@@ -1,0 +1,1 @@
+docker exec -it cliente-filial ping -c 4 2001:db8:2::2

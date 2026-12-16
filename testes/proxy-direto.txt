@@ -1,0 +1,1 @@
+docker exec -it cliente-filial curl -6 -i http://[2001:db8:2::50]
